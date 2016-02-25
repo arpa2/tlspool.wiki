@@ -1,1 +1,1 @@
-Welcome to the tlspool wiki!
+Please visit the [TLS Pool home page](http://tlspool.arpa2.net)
